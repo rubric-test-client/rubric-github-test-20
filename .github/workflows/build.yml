@@ -9,4 +9,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build
-        run: echo 'everything needed is in the repository'
+        run: echo 'a file that is not in the repository' \&\& exit 1
